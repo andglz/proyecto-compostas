@@ -1,3 +1,4 @@
+
 {% load static %}
 <!doctype html>
 <html lang="es">
@@ -9,25 +10,40 @@
   <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark navbar-verde">
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-verde sticky-top">
   <div class="container">
     <a class="navbar-brand fw-bold" href="{% url 'inicio' %}">🌱 Compostas</a>
+
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
     </button>
+
     <div class="collapse navbar-collapse" id="menu">
       <div class="navbar-nav ms-auto">
         <a class="nav-link" href="{% url 'inicio' %}">Inicio</a>
+        <a class="nav-link" href="{% url 'inicio' %}#que-es">¿Qué es?</a>
+        <a class="nav-link" href="{% url 'inicio' %}#utilidad">¿Para qué sirve?</a>
+        <a class="nav-link" href="{% url 'inicio' %}#como-hacer">Cómo hacerla</a>
+        <a class="nav-link" href="{% url 'inicio' %}#beneficios">Beneficios</a>
+        <a class="nav-link" href="{% url 'inicio' %}#paec">PAEC</a>
         <a class="nav-link" href="{% url 'consejos' %}">Consejos</a>
-        <a class="nav-link" href="/admin/">Administración</a>
       </div>
     </div>
   </div>
 </nav>
-<main>{% block content %}{% endblock %}</main>
+
+<main>
+  {% block content %}{% endblock %}
+</main>
+
 <footer class="footer text-center py-4 mt-5">
-  <div class="container">Proyecto escolar informativo sobre el aprovechamiento de residuos orgánicos.</div>
+  <div class="container">
+    <p class="mb-1 fw-bold">🌱 Proyecto PAEC: Compostaje</p>
+    <p class="mb-0">Aprovechemos los residuos orgánicos y cuidemos nuestro planeta.</p>
+  </div>
 </footer>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
