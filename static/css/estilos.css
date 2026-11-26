@@ -1,0 +1,22 @@
+ :root {
+  --verde-oscuro: #214b37;
+  --verde: #367653;
+  --verde-claro: #eaf3e9;
+  --texto: #26352b;
+}
+body { color: var(--texto); font-family: Arial, Helvetica, sans-serif; }
+.navbar-verde { background: var(--verde-oscuro); }
+.hero { background: linear-gradient(120deg, #eaf3e9, #f8f5e9); }
+.hero p { max-width: 650px; }
+.etiqueta { color: var(--verde); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.ilustracion { display: grid; place-items: center; min-height: 260px; border-radius: 32px; background: #d7e9d4; font-size: 9rem; }
+.texto-central { max-width: 850px; margin: auto; text-align: center; font-size: 1.12rem; line-height: 1.8; }
+.tarjeta, .paso { padding: 28px; border: 1px solid #e1e9e1; border-radius: 18px; background: white; box-shadow: 0 8px 24px rgba(30, 65, 40, .06); }
+.tarjeta h3, .paso h3 { color: var(--verde-oscuro); font-weight: 700; }
+.icono { margin-bottom: 12px; font-size: 2.3rem; }
+.seccion-suave { background: #f4f7f1; }
+.lista-verde li { margin-bottom: 10px; }
+.aviso { padding: 30px; border-left: 5px solid #c18b35; border-radius: 12px; background: #fff7e8; }
+.paso b { display: inline-block; margin-bottom: 12px; color: var(--verde); font-size: 2rem; }
+.nota { padding: 18px; border-radius: 12px; background: var(--verde-claro); }
+.footer { background: var(--verde-oscuro); color: white; }

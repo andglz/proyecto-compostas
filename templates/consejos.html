@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Consejos | Compostas{% endblock %}
+{% block content %}
+<section class="container py-5">
+  <span class="etiqueta">Guía práctica</span>
+  <h1 class="fw-bold mt-2">Consejos para tu composta</h1>
+  <p class="lead">Pequeñas acciones ayudan a mantener el proceso en buenas condiciones.</p>
+  <div class="row g-4 mt-2">
+    <div class="col-md-6"><article class="tarjeta h-100"><div class="icono">💧</div><h2 class="h4">Controla la humedad</h2><p>La mezcla debe sentirse húmeda, pero no empapada. Si está demasiado mojada, agrega material seco.</p></article></div>
+    <div class="col-md-6"><article class="tarjeta h-100"><div class="icono">🌬️</div><h2 class="h4">Permite que entre aire</h2><p>Remueve la mezcla de vez en cuando para favorecer la circulación de aire y la descomposición.</p></article></div>
+    <div class="col-md-6"><article class="tarjeta h-100"><div class="icono">⚖️</div><h2 class="h4">Equilibra los materiales</h2><p>Combina residuos húmedos con hojas secas, cartón sin plastificar u otros materiales secos adecuados.</p></article></div>
+    <div class="col-md-6"><article class="tarjeta h-100"><div class="icono">🔎</div><h2 class="h4">Observa el proceso</h2><p>Si aparecen malos olores, revisa si hay exceso de humedad o materiales no adecuados.</p></article></div>
+  </div>
+  <hr class="my-5">
+  <h2 class="fw-bold">Consejos agregados desde administración</h2>
+  {% for consejo in consejos %}
+    <article class="tarjeta mt-3"><h3 class="h5">{{ consejo.titulo }}</h3><p class="mb-0">{{ consejo.contenido|linebreaksbr }}</p></article>
+  {% empty %}
+    <p class="text-secondary">Todavía no se han agregado consejos desde el panel de administración.</p>
+  {% endfor %}
+</section>
+{% endblock %}
